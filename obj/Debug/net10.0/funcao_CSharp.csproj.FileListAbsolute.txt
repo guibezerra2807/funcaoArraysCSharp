@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\funcao_CSharp\bin\Debug\net10.0\funcao_CSharp.exe
+C:\Users\fic\Desktop\funcao_CSharp\bin\Debug\net10.0\funcao_CSharp.deps.json
+C:\Users\fic\Desktop\funcao_CSharp\bin\Debug\net10.0\funcao_CSharp.runtimeconfig.json
+C:\Users\fic\Desktop\funcao_CSharp\bin\Debug\net10.0\funcao_CSharp.dll
+C:\Users\fic\Desktop\funcao_CSharp\bin\Debug\net10.0\funcao_CSharp.pdb
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.AssemblyInfo.cs
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.dll
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\refint\funcao_CSharp.dll
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.pdb
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\funcao_CSharp.genruntimeconfig.cache
+C:\Users\fic\Desktop\funcao_CSharp\obj\Debug\net10.0\ref\funcao_CSharp.dll
